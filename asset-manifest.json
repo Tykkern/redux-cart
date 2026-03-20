@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/redux-cart/static/css/main.75ddbb5a.css",
+    "main.js": "/redux-cart/static/js/main.e319dde2.js",
+    "index.html": "/redux-cart/index.html",
+    "main.75ddbb5a.css.map": "/redux-cart/static/css/main.75ddbb5a.css.map",
+    "main.e319dde2.js.map": "/redux-cart/static/js/main.e319dde2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.75ddbb5a.css",
+    "static/js/main.e319dde2.js"
+  ]
+}
