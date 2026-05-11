@@ -1,31 +1,30 @@
-import { useDispatch } from "react-redux";
-import { increment, decrement } from "../../redux/actions";
-import "./CartItem.module.css"; 
+import React from 'react';
+import { useDispatch } from 'react-redux';
+import styles from './CartItem.module.css';
 
-export default function CartItem({ item }) {
+const CartItem = ({ id, title, count }) => {
   const dispatch = useDispatch();
 
   return (
-    <div className="cart-item">
-      <div className="title">{item.title}</div>
-
-      <div className="controls">
+    <div className={styles.item}>
+      <span className={styles.title}>{title}</span>
+      <div className={styles.controls}>
         <button
-          onClick={() => dispatch(decrement(item.id))}
-          disabled={item.count <= 1}
-        >
-          –
-        </button>
-
-        <span className="count">{item.count}</span>
-
-        <button
-          onClick={() => dispatch(increment(item.id))}
-          disabled={item.count >= 25}
+          className={styles.btn}
+          onClick={() => dispatch({ type: 'INCREMENT', id })}
         >
           +
+        </button>
+        <span className={styles.count}>{count}</span>
+        <button
+          className={styles.btn}
+          onClick={() => dispatch({ type: 'DECREMENT', id })}
+        >
+          -
         </button>
       </div>
     </div>
   );
-}
+};
+
+export default CartItem;

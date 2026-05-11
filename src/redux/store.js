@@ -1,4 +1,6 @@
-import { createStore } from "redux";
-import { cartReducer } from "./reducer";
+import { createStore } from 'redux';
+import cartReducer from './reducer';
 
-export const store = createStore(cartReducer);
+const store = createStore(cartReducer);
+
+export default store;

@@ -1,0 +1,37 @@
+.cart {
+  max-width: 600px;
+  margin: 60px auto;
+  font-family: sans-serif;
+}
+
+.heading {
+  font-size: 28px;
+  color: #222;
+  margin-bottom: 24px;
+  padding: 0 24px;
+}
+
+.list {
+  border: 1px solid #8f7878;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.addBtn {
+  margin-top: 24px;
+  margin-left: 24px;
+  padding: 10px 24px;
+  font-size: 16px;
+  background: #222;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: auto;
+  display: inline-block;
+}
+
+.addBtn:hover {
+  background: #444;
+}
