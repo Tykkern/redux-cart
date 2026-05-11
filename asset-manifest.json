@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/redux-cart/static/css/main.75ddbb5a.css",
-    "main.js": "/redux-cart/static/js/main.e319dde2.js",
+    "main.css": "/redux-cart/static/css/main.bd2934e0.css",
+    "main.js": "/redux-cart/static/js/main.7d6677ce.js",
     "index.html": "/redux-cart/index.html",
-    "main.75ddbb5a.css.map": "/redux-cart/static/css/main.75ddbb5a.css.map",
-    "main.e319dde2.js.map": "/redux-cart/static/js/main.e319dde2.js.map"
+    "main.bd2934e0.css.map": "/redux-cart/static/css/main.bd2934e0.css.map",
+    "main.7d6677ce.js.map": "/redux-cart/static/js/main.7d6677ce.js.map"
   },
   "entrypoints": [
-    "static/css/main.75ddbb5a.css",
-    "static/js/main.e319dde2.js"
+    "static/css/main.bd2934e0.css",
+    "static/js/main.7d6677ce.js"
   ]
 }
